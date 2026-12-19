@@ -128,6 +128,8 @@ constexpr auto kDShardLength =
         "segmentation of rows for parallel processing in the FastADC algorithm";
 // FastOD
 constexpr auto kDTimeLimitSeconds = "max running time of the algorithm. Pass 0 to remove limit";
+// FDHits
+constexpr auto kDFDHitsMode = "FDHits mode: union or per_target";
 // GFD
 constexpr auto kDGfdData = "Path to file with GFD";
 constexpr auto kDGraphData = "Path to dot-file with graph";
@@ -188,6 +190,10 @@ constexpr auto kDMaxEpsilon =
 constexpr auto kDMinEpsilon =
         "Minimal value of epsilon, which shows how much values deviate from exact dependency "
         "(default is 0).";
+constexpr auto kDMaxDelta =
+        "Maximal value of delta, which is a probability at which values satisfy the dependency "
+        "(default is 0 if min_eps or max_eps is passed, 0.9 otherwise).";
+
 constexpr auto kDMinDelta =
         "Minimal value of delta, which is a probability at which values satisfy the dependency "
         "(default is 0 if min_eps or max_eps is passed, 0.9 otherwise).";

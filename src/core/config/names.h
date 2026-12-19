@@ -84,6 +84,8 @@ constexpr auto kMinimumSharedValue = "minimum_shared_value";
 constexpr auto kShardLength = "shard_length";
 // FastOD
 constexpr auto kTimeLimitSeconds = "time_limit";
+// FDHits
+constexpr auto kFDHitsMode = "fdhits_mode";
 // GFD
 constexpr auto kGfdData = "gfd";
 constexpr auto kGraphData = "graph";
@@ -122,6 +124,7 @@ constexpr auto kColumnIndices = "column_indices";
 constexpr auto kDeltaSteps = "delta_steps";
 constexpr auto kDiagonalThreshold = "diagonal_threshold";
 constexpr auto kDomain = "domain";
+constexpr auto kMaxDelta = "max_delta";
 constexpr auto kMinDelta = "min_delta";
 constexpr auto kMaxEpsilon = "max_epsilon";
 constexpr auto kMinEpsilon = "min_epsilon";
